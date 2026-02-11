@@ -1,0 +1,10 @@
+#plant-canvas {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background: #F8F9FA;
+  pointer-events: none;
+}
